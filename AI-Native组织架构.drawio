@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram id="ai-native-org-v4" name="AI Native 组织形态 v4">
-    <mxGraphModel dx="1915" dy="1063" grid="0" gridSize="10" guides="1" tooltips="1" connect="0" arrows="0" fold="0" page="0" pageScale="1" pageWidth="1900" pageHeight="1100" background="#FAFAFA" math="0" shadow="0">
+    <mxGraphModel dx="1077" dy="727" grid="0" gridSize="10" guides="1" tooltips="1" connect="0" arrows="0" fold="0" page="0" pageScale="1" pageWidth="1900" pageHeight="1100" background="#FAFAFA" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -180,6 +180,9 @@
             <mxPoint x="1400" y="356" as="sourcePoint" />
             <mxPoint x="1320" y="436" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="DKMm9HU7Ahm4DhuTX6UH-1" parent="1" style="rounded=0;fillColor=#E0E4EC;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="1780" x="60" y="767" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

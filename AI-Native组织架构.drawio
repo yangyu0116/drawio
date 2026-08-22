@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram id="ai-native-org-v4" name="AI Native 组织形态 v4">
-    <mxGraphModel dx="2264" dy="1256" grid="0" gridSize="10" guides="1" tooltips="1" connect="0" arrows="0" fold="0" page="0" pageScale="1" pageWidth="1900" pageHeight="1100" background="#FAFAFA" math="0" shadow="0">
+    <mxGraphModel dx="1915" dy="1063" grid="0" gridSize="10" guides="1" tooltips="1" connect="0" arrows="0" fold="0" page="0" pageScale="1" pageWidth="1900" pageHeight="1100" background="#FAFAFA" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -76,10 +76,10 @@
             <mxPoint x="710" y="740" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="exp_vendor" parent="1" style="rounded=1;arcSize=16;fillColor=#EAE6F8;strokeColor=#9B8EDA;strokeWidth=1.5;fontColor=#3D2D8A;fontSize=14;align=center;verticalAlign=middle;html=1;" value="&lt;b style=&#39;font-size:16px&#39;&gt;供应商领域专家&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:12px;color:#6A5AAA&#39;&gt;行业判断 / 战略校准&lt;/font&gt;" vertex="1">
+        <mxCell id="exp_vendor" parent="1" style="rounded=1;arcSize=16;fillColor=#EAE6F8;strokeColor=#9B8EDA;strokeWidth=1.5;fontColor=#3D2D8A;fontSize=14;align=center;verticalAlign=middle;html=1;" value="&lt;b style=&quot;font-size:16px&quot;&gt;供应商领域专家&lt;/b&gt;" vertex="1">
           <mxGeometry height="80" width="260" x="730" y="200" as="geometry" />
         </mxCell>
-        <mxCell id="exp_catalan" parent="1" style="rounded=1;arcSize=16;fillColor=#EAE6F8;strokeColor=#9B8EDA;strokeWidth=1.5;fontColor=#3D2D8A;fontSize=14;align=center;verticalAlign=middle;html=1;" value="&lt;b style=&#39;font-size:16px&#39;&gt;加特兰领域专家&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:12px;color:#6A5AAA&#39;&gt;行业判断 / 战略校准&lt;/font&gt;" vertex="1">
+        <mxCell id="exp_catalan" parent="1" style="rounded=1;arcSize=16;fillColor=#EAE6F8;strokeColor=#9B8EDA;strokeWidth=1.5;fontColor=#3D2D8A;fontSize=14;align=center;verticalAlign=middle;html=1;" value="&lt;b style=&quot;font-size:16px&quot;&gt;加特兰领域专家&lt;/b&gt;" vertex="1">
           <mxGeometry height="80" width="260" x="1220" y="200" as="geometry" />
         </mxCell>
         <mxCell id="lbl1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=12;fontColor=#6A5AAA;align=left;verticalAlign=middle;" value="领域专家" vertex="1">

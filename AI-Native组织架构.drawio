@@ -7,9 +7,6 @@
         <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontStyle=1;fontSize=30;fontColor=#1A1F2E;" value="最小工作单元从 人 变为 人 + Agent" vertex="1">
           <mxGeometry height="42" width="640" x="60" y="32" as="geometry" />
         </mxCell>
-        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=15;fontColor=#7A8494;verticalAlign=middle;" value="AI 正在把团队从金字塔改写成工作图谱" vertex="1">
-          <mxGeometry height="26" width="560" x="60" y="76" as="geometry" />
-        </mxCell>
         <mxCell id="hdiv" parent="1" style="rounded=0;fillColor=#E0E4EC;strokeColor=none;" value="" vertex="1">
           <mxGeometry height="2" width="1780" x="60" y="108" as="geometry" />
         </mxCell>
@@ -94,16 +91,16 @@
         <mxCell id="ec1" edge="1" parent="1" source="exp_catalan" style="strokeColor=#6A7494;strokeWidth=1.5;opacity=55;endArrow=block;endFill=1;endSize=8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="ou_catalan" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="ou_vendor" parent="1" style="rounded=1;arcSize=14;fillColor=#D6EFE8;strokeColor=#5AB090;strokeWidth=1.5;fontColor=#1A5A3A;fontSize=13;align=center;verticalAlign=middle;html=1;" value="&lt;b style=&#39;font-size:14px&#39;&gt;供应商平台&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;人 + Agent 编排执行&lt;/font&gt;" vertex="1">
+        <mxCell id="ou_vendor" parent="1" style="rounded=1;arcSize=14;fillColor=#D6EFE8;strokeColor=#5AB090;strokeWidth=1.5;fontColor=#1A5A3A;fontSize=13;align=center;verticalAlign=middle;html=1;" value="&lt;b style=&quot;font-size:14px&quot;&gt;东风平台&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;人 + Agent 编排执行&lt;/font&gt;" vertex="1">
           <mxGeometry height="72" width="200" x="730" y="360" as="geometry" />
         </mxCell>
-        <mxCell id="ou_force" parent="1" style="rounded=1;arcSize=14;fillColor=#D6EFE8;strokeColor=#5AB090;strokeWidth=1.5;fontColor=#1A5A3A;fontSize=13;align=center;verticalAlign=middle;html=1;" value="&lt;b style=&#39;font-size:14px&#39;&gt;运力平台&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;人 + Agent 编排执行&lt;/font&gt;" vertex="1">
+        <mxCell id="ou_force" parent="1" style="rounded=1;arcSize=14;fillColor=#D6EFE8;strokeColor=#5AB090;strokeWidth=1.5;fontColor=#1A5A3A;fontSize=13;align=center;verticalAlign=middle;html=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;商管平台&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;人 + Agent 编排执行&lt;/font&gt;" vertex="1">
           <mxGeometry height="72" width="200" x="950" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="ou_catalan" parent="1" style="rounded=1;arcSize=14;fillColor=#D6EFE8;strokeColor=#5AB090;strokeWidth=1.5;fontColor=#1A5A3A;fontSize=13;align=center;verticalAlign=middle;html=1;" value="&lt;b style=&#39;font-size:14px&#39;&gt;运营平台&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;人 + Agent 编排执行&lt;/font&gt;" vertex="1">
+        <mxCell id="ou_catalan" parent="1" style="rounded=1;arcSize=14;fillColor=#D6EFE8;strokeColor=#5AB090;strokeWidth=1.5;fontColor=#1A5A3A;fontSize=13;align=center;verticalAlign=middle;html=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;奖励研发&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;人 + Agent 编排执行&lt;/font&gt;" vertex="1">
           <mxGeometry height="72" width="200" x="1170" y="360" as="geometry" />
         </mxCell>
-        <mxCell id="ou_engine" parent="1" style="rounded=1;arcSize=14;fillColor=#D6EFE8;strokeColor=#5AB090;strokeWidth=1.5;fontColor=#1A5A3A;fontSize=13;align=center;verticalAlign=middle;html=1;" value="&lt;b style=&#39;font-size:14px&#39;&gt;运营引擎&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;人 + Agent 编排执行&lt;/font&gt;" vertex="1">
+        <mxCell id="ou_engine" parent="1" style="rounded=1;arcSize=14;fillColor=#D6EFE8;strokeColor=#5AB090;strokeWidth=1.5;fontColor=#1A5A3A;fontSize=13;align=center;verticalAlign=middle;html=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;装备研发&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;人 + Agent 编排执行&lt;/font&gt;" vertex="1">
           <mxGeometry height="72" width="200" x="1390" y="340" as="geometry" />
         </mxCell>
         <mxCell id="ou_fe" parent="1" style="rounded=1;arcSize=14;fillColor=#D6EFE8;strokeColor=#5AB090;strokeWidth=1.5;fontColor=#1A5A3A;fontSize=13;align=center;verticalAlign=middle;html=1;" value="&lt;b style=&#39;font-size:14px&#39;&gt;全栈工程&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;人 + Agent 编排执行&lt;/font&gt;" vertex="1">
@@ -193,7 +190,7 @@
         <mxCell id="aa35" edge="1" parent="1" source="ag3" style="strokeColor=#D08070;strokeWidth=1;opacity=25;endArrow=none;dashed=1;dashPattern=4 4;" target="ag5" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="aiops" parent="1" style="rounded=1;arcSize=8;fillColor=#EAECF0;strokeColor=#B8BCCF;strokeWidth=1.5;fontColor=#3A3A4A;fontSize=14;align=center;verticalAlign=middle;html=1;" value="&lt;b style=&#39;font-size:15px&#39;&gt;维护人员 / AI Ops&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:12px;color:#6A6A7A&#39;&gt;监控、修复、迭代，防止 Agent 失控失效&lt;/font&gt;" vertex="1">
+        <mxCell id="aiops" parent="1" style="rounded=1;arcSize=8;fillColor=#EAECF0;strokeColor=#B8BCCF;strokeWidth=1.5;fontColor=#3A3A4A;fontSize=14;align=center;verticalAlign=middle;html=1;" value="&lt;b style=&quot;font-size:15px&quot;&gt;运维 / AI Native底座&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px; color: rgb(106, 106, 122);&quot;&gt;监控、修复、迭代，防止 Agent 失控失效&lt;/font&gt;" vertex="1">
           <mxGeometry height="72" width="930" x="710" y="760" as="geometry" />
         </mxCell>
         <mxCell id="ops1" edge="1" parent="1" source="aiops" style="strokeColor=#9AAAB8;strokeWidth=1.2;opacity=50;endArrow=block;endFill=0;endSize=7;dashed=1;dashPattern=6 4;exitX=0.15;exitY=0;entryX=0.5;entryY=1;" target="ag1" value="">
@@ -241,8 +238,11 @@
         <mxCell id="lg4t" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=12;fontColor=#5A6474;" value="AI Ops 治理层" vertex="1">
           <mxGeometry height="22" width="110" x="1528" y="870" as="geometry" />
         </mxCell>
-        <mxCell id="footer" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;fontSize=13;fontColor=#7A8494;verticalAlign=middle;" value="工作图谱：围绕目标，人机混编 · Agent 网状互调 · AI Ops 兜底治理" vertex="1">
-          <mxGeometry height="26" width="660" x="1100" y="920" as="geometry" />
+        <mxCell id="CXBR0cmxQqlxWf1m9lCW-1" edge="1" parent="1" source="exp_catalan" style="strokeColor=#6A7494;strokeWidth=1.5;opacity=55;endArrow=block;endFill=1;endSize=8;" target="ou_engine" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1372" y="344" as="sourcePoint" />
+            <mxPoint x="1292" y="424" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
